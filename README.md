@@ -41,3 +41,9 @@ node server.js
 - HTML Canvas API
 
 외부 라이브러리나 빌드 과정 없이 실행됩니다. 웹 폰트는 Google Fonts를 사용합니다.
+
+## 발표 자료
+
+WHAT · WHY · WHEN의 흐름으로 프로젝트를 소개하는 애니메이션 웹 슬라이드는 [`docs/`](docs/)에 있습니다. 실제 플레이 화면 캡처와 키보드·터치로 넘기는 프레젠테이션을 포함합니다.
+
+배포된 슬라이드: https://aliacey324.github.io/neon-dodge/
