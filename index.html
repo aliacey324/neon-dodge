@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b16" />
+    <title>NEON DODGE — 우주 생존 게임</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="logo" href="#" aria-label="Neon Dodge 홈"><span class="logo-mark">✳</span> NEON<span class="logo-light">DODGE</span></a>
+        <div class="online-status"><span class="status-dot"></span> ARCADE SYSTEM ONLINE</div>
+        <button class="sound-button" type="button" aria-pressed="false" title="효과음 켜기">SOUND <span>OFF</span></button>
+      </header>
+
+      <section class="game-layout" aria-label="네온 닷지 게임">
+        <div class="game-heading">
+          <div>
+            <p class="eyebrow">ENDLESS SURVIVAL · NO. 001</p>
+            <h1>NEON <span>DODGE</span></h1>
+          </div>
+          <p class="heading-note">피하고, 버티고,<br />최고 기록을 갱신하세요.</p>
+        </div>
+
+        <div class="game-frame">
+          <div class="game-hud">
+            <div class="hud-item"><span class="hud-label">SCORE</span><strong id="score">000000</strong></div>
+            <div class="hud-center"><span class="live-dot"></span> SECTOR <span id="sector">01</span><span class="hud-divider">/</span><span id="level">LV 01</span></div>
+            <div class="hud-item hud-best"><span class="hud-label">BEST</span><strong id="best">000000</strong></div>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="game" aria-label="별을 조종해 운석을 피하세요"></canvas>
+            <div class="scanlines" aria-hidden="true"></div>
+            <div class="game-overlay" id="overlay">
+              <div class="overlay-content">
+                <span class="overlay-kicker" id="overlay-kicker">READY, PILOT?</span>
+                <h2 id="overlay-title">우주에서<br /><span>살아남아라.</span></h2>
+                <p id="overlay-description">끝없이 쏟아지는 운석을 피하고<br />최고 점수에 도전하세요.</p>
+                <button class="start-button" id="start-button" type="button"><span id="button-label">게임 시작</span><span class="button-arrow">↗</span></button>
+                <span class="key-hint" id="key-hint">PRESS <kbd>ENTER</kbd> TO START</span>
+              </div>
+            </div>
+            <div class="upgrade-screen" id="upgrade-screen" aria-live="polite">
+              <div class="upgrade-panel">
+                <p class="upgrade-kicker">SECTOR CLEARED <span>✳</span> PICK ONE</p>
+                <h2>전술 <span>업그레이드</span></h2>
+                <p class="upgrade-subtitle">하나를 선택하면 바로 다음 웨이브가 시작됩니다.</p>
+                <div class="upgrade-options" id="upgrade-options"></div>
+                <span class="key-hint">CLICK TO SELECT <span class="upgrade-key-hint">· OR PRESS 1 / 2 / 3</span></span>
+              </div>
+            </div>
+            <div class="evolution-alert" id="evolution-alert" role="status" aria-live="polite">
+              <span class="evolution-symbol">✦</span>
+              <span><strong id="evolution-name">SKILL EVOLVED</strong><small id="evolution-description"></small></span>
+            </div>
+            <div class="mobile-hint" aria-hidden="true">화면을 터치해 우주선을 움직이세요</div>
+          </div>
+          <div class="game-footer">
+            <div class="lives" aria-label="남은 목숨"><span class="hud-label">SHIELDS</span><span class="shield-icons" id="shields">◆ ◆ ◆</span></div>
+            <span class="game-tip">TIP <span>움직임을 멈추지 마세요.</span></span>
+            <span class="controls-hint"><kbd>←</kbd><kbd>→</kbd> MOVE <span class="control-divider">/</span> <kbd>A</kbd><kbd>D</kbd></span>
+          </div>
+          <div class="build-loadout">
+            <span class="loadout-label">LOADOUT</span>
+            <div class="build-chips" id="build-chips"><span class="build-empty">업그레이드를 선택하세요</span></div>
+          </div>
+        </div>
+        <div class="below-game">
+          <span><i>01</i> AVOID THE ASTEROIDS</span>
+          <span class="below-center">MADE FOR THE NIGHT SHIFT <b>✳</b></span>
+          <span>ONE MORE ROUND <i>↗</i></span>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <span>NEON DODGE ARCADE</span>
+        <span>USE ARROW KEYS OR A / D · TOUCH TO MOVE</span>
+        <span>© 2025</span>
+      </footer>
+    </main>
+  </body>
+</html>
